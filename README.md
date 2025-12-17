@@ -1,0 +1,2 @@
+# pt
+bang kodrat
